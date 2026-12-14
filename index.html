@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuickTools Hub – Free Online Calculators & Tools</title>
+<meta name="description" content="Use free online tools: age calculator, percentage calculator, GST calculator, EMI calculator, word counter, image compressor and unit converter. No signup required.">
+<meta name="keywords" content="free online tools, age calculator, GST calculator, EMI calculator, percentage calculator, image compressor, word counter">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="QuickTools Hub – Free Online Tools">
+<meta property="og:description" content="Fast, simple and free online calculators and tools.">
+<meta property="og:type" content="website">
+<style>
+:root{--bg:#f5f7fb;--card:#fff;--ink:#172033;--muted:#65718a;--brand:#315efb;--line:#e5e9f2;--soft:#eef2ff}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+header{background:linear-gradient(120deg,#142b72,#315efb);color:#fff;padding:24px 18px 32px}
+.wrap{max-width:1100px;margin:auto}.top{display:flex;align-items:center;justify-content:space-between;gap:12px}.logo{font-size:22px;font-weight:800;letter-spacing:-.5px}.tag{font-size:12px;background:#ffffff22;border:1px solid #ffffff55;padding:6px 10px;border-radius:99px}
+.hero{padding:35px 0 10px}.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.1;margin:0 0 12px;max-width:700px}.hero p{margin:0;color:#e3e9ff;font-size:17px;max-width:650px}
+main{padding:24px 18px 60px}.search{width:100%;padding:15px 17px;border:1px solid var(--line);border-radius:13px;font-size:16px;outline:none;background:#fff;margin-bottom:18px}.search:focus,input:focus,textarea:focus,select:focus{border-color:var(--brand);box-shadow:0 0 0 3px #315efb18}
+.ad{border:1px dashed #b7c1d7;background:#fafbff;color:#7a8498;text-align:center;padding:15px;border-radius:12px;margin:18px 0;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:16px}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:19px;box-shadow:0 4px 18px #17203308}.tool-card{cursor:pointer;transition:.18s}.tool-card:hover{transform:translateY(-3px);border-color:#b8c6ff;box-shadow:0 10px 25px #315efb12}.emoji{font-size:27px}.tool-card h3{margin:8px 0 4px}.muted{color:var(--muted);font-size:14px}.panel{margin-top:22px;display:none}.panel.active{display:block}.panel h2{margin:0 0 5px}.field{margin:13px 0}.field label{display:block;font-weight:650;font-size:14px;margin-bottom:6px}input,textarea,select{width:100%;padding:11px 12px;border:1px solid #d9dfeb;border-radius:9px;background:#fff;font:inherit;color:var(--ink)}textarea{min-height:120px;resize:vertical}.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+button{border:0;border-radius:9px;background:var(--brand);color:#fff;padding:11px 16px;font-weight:700;font-size:14px;cursor:pointer}button.secondary{background:var(--soft);color:#2448d8}button:hover{filter:brightness(.96)}.result{margin-top:13px;padding:13px;background:#f0f5ff;border:1px solid #dce6ff;border-radius:10px;font-weight:650;min-height:45px;overflow-wrap:anywhere}.back{margin:0 0 15px}.hidden{display:none!important}
+footer{background:#111b35;color:#dce4ff;padding:30px 18px}footer a{color:#fff}footer p{font-size:13px;color:#b9c5e5}.footlinks{display:flex;gap:16px;flex-wrap:wrap;font-size:14px}
+.small{font-size:12px;color:var(--muted)}.notice{font-size:13px;color:#6c7891;margin-top:12px}
+@media(max-width:600px){header{padding-top:18px}.hero{padding-top:28px}.grid{grid-template-columns:1fr 1fr;gap:10px}.tool-card{padding:14px}.tool-card h3{font-size:15px}.tool-card .muted{font-size:12px}}
+@media(max-width:390px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="top"><div class="logo">⚡ QuickTools Hub</div><div class="tag">100% free · No signup</div></div>
+  <section class="hero"><h1>Useful tools. Simple answers.</h1><p>Free online calculators and everyday tools that work right in your browser. Fast, private and easy to use.</p></section>
+</div></header>
+<main class="wrap">
+  <div class="ad">Advertisement space — connect an approved ad network after your site is eligible.</div>
+  <input id="search" class="search" type="search" placeholder="🔎 Search a tool (e.g. GST, age, image)..." aria-label="Search tools">
+  <section id="tools" class="grid">
+    <article class="card tool-card" data-tool="age"><div class="emoji">🎂</div><h3>Age Calculator</h3><div class="muted">Calculate your exact age in years, months and days.</div></article>
+    <article class="card tool-card" data-tool="percentage"><div class="emoji">％</div><h3>Percentage Calculator</h3><div class="muted">Find percentages and percentage changes.</div></article>
+    <article class="card tool-card" data-tool="gst"><div class="emoji">🧾</div><h3>GST Calculator</h3><div class="muted">Add or remove GST from an amount.</div></article>
+    <article class="card tool-card" data-tool="emi"><div class="emoji">🏠</div><h3>EMI Calculator</h3><div class="muted">Estimate monthly loan payments.</div></article>
+    <article class="card tool-card" data-tool="words"><div class="emoji">✍️</div><h3>Word Counter</h3><div class="muted">Count words, characters and reading time.</div></article>
+    <article class="card tool-card" data-tool="image"><div class="emoji">🖼️</div><h3>Image Compressor</h3><div class="muted">Compress JPG, PNG or WebP images in your browser.</div></article>
+    <article class="card tool-card" data-tool="unit"><div class="emoji">📏</div><h3>Length Converter</h3><div class="muted">Convert mm, cm, metres, km, inches and feet.</div></article>
+    <article class="card tool-card" data-tool="discount"><div class="emoji">🏷️</div><h3>Discount Calculator</h3><div class="muted">Find sale price and money saved.</div></article>
+  </section>
+
+  <section id="panel" class="card panel" aria-live="polite">
+    <button class="secondary back" id="back">← All tools</button>
+    <div id="toolcontent"></div>
+  </section>
+  <div class="ad">Advertisement space</div>
+  <section class="card"><h2>Why use QuickTools Hub?</h2><p class="muted">Our tools are designed to be quick and straightforward. Calculations happen in your browser for most tools, so you do not need to create an account or upload text to a server.</p><p class="small">Note: Results are estimates for general information. Verify important financial, tax or legal calculations with a qualified professional.</p></section>
+  <section class="card" style="margin-top:16px"><h2>Frequently asked questions</h2><h3>Are these tools free?</h3><p class="muted">Yes. The tools on this website are free to use.</p><h3>Do I need to sign up?</h3><p class="muted">No account or registration is required.</p><h3>Can I use this website on mobile?</h3><p class="muted">Yes. The layout works on phones, tablets and computers.</p></section>
+</main>
+<footer><div class="wrap"><div class="logo">⚡ QuickTools Hub</div><p>Free browser-based tools for everyday tasks.</p><div class="footlinks"><a href="about.html">About</a><a href="privacy.html">Privacy Policy</a><a href="contact.html">Contact</a></div><p>© <span id="year"></span> QuickTools Hub. All rights reserved.</p></div></footer>
+<script>
+const $=s=>document.querySelector(s), panel=$('#panel'), content=$('#toolcontent'), cards=[...document.querySelectorAll('.tool-card')];
+$('#year').textContent=new Date().getFullYear();
+const templates={
+age:`<h2>🎂 Age Calculator</h2><p class="muted">Choose your date of birth.</p><div class="field"><label>Date of birth</label><input id="dob" type="date"></div><button onclick="calcAge()">Calculate age</button><div class="result" id="out">Your age will appear here.</div>`,
+percentage:`<h2>％ Percentage Calculator</h2><div class="row"><div class="field"><label>What is (%) of a number?</label><input id="p1" type="number" placeholder="e.g. 20"></div><div class="field"><label>Number</label><input id="p2" type="number" placeholder="e.g. 500"></div></div><button onclick="calcPercent()">Calculate</button><div class="result" id="out">Result will appear here.</div>`,
+gst:`<h2>🧾 GST Calculator</h2><div class="row"><div class="field"><label>Amount (₹)</label><input id="amount" type="number" min="0" placeholder="1000"></div><div class="field"><label>GST rate</label><select id="rate"><option value="5">5%</option><option value="12">12%</option><option value="18" selected>18%</option><option value="28">28%</option></select></div></div><div class="row"><div class="field"><label>Calculation</label><select id="gstmode"><option value="add">Add GST</option><option value="remove">Remove GST (amount includes GST)</option></select></div></div><button onclick="calcGST()">Calculate GST</button><div class="result" id="out">Result will appear here.</div>`,
+emi:`<h2>🏠 EMI Calculator</h2><div class="row"><div class="field"><label>Loan amount (₹)</label><input id="principal" type="number" placeholder="500000"></div><div class="field"><label>Annual interest rate (%)</label><input id="interest" type="number" step=".01" placeholder="9"></div><div class="field"><label>Loan tenure (years)</label><input id="years" type="number" step=".1" placeholder="5"></div></div><button onclick="calcEMI()">Calculate EMI</button><div class="result" id="out">Your EMI will appear here.</div>`,
+words:`<h2>✍️ Word Counter</h2><div class="field"><label>Paste or type your text</label><textarea id="wordsText" placeholder="Start typing here..." oninput="countWords()"></textarea></div><div class="result" id="out">Words: 0 · Characters: 0 · Reading time: 0 min</div>`,
+image:`<h2>🖼️ Image Compressor</h2><p class="muted">Select an image. It is processed locally in your browser.</p><div class="field"><label>Choose image</label><input id="imageFile" type="file" accept="image/*"></div><div class="field"><label>Quality: <span id="qval">75%</span></label><input id="quality" type="range" min="20" max="95" value="75" oninput="document.getElementById('qval').textContent=this.value+'%'"></div><button onclick="compressImage()">Compress image</button><div class="result" id="out">Compressed image will be ready here.</div>`,
+unit:`<h2>📏 Length Converter</h2><div class="row"><div class="field"><label>Value</label><input id="unitval" type="number" value="1"></div><div class="field"><label>From</label><select id="from"><option value="mm">Millimetres</option><option value="cm">Centimetres</option><option value="m" selected>Metres</option><option value="km">Kilometres</option><option value="in">Inches</option><option value="ft">Feet</option></select></div><div class="field"><label>To</label><select id="to"><option value="mm">Millimetres</option><option value="cm">Centimetres</option><option value="m">Metres</option><option value="km">Kilometres</option><option value="in">Inches</option><option value="ft" selected>Feet</option></select></div></div><button onclick="convertUnit()">Convert</button><div class="result" id="out">Result will appear here.</div>`,
+discount:`<h2>🏷️ Discount Calculator</h2><div class="row"><div class="field"><label>Original price (₹)</label><input id="price" type="number" placeholder="2000"></div><div class="field"><label>Discount (%)</label><input id="discount" type="number" placeholder="25"></div></div><button onclick="calcDiscount()">Calculate</button><div class="result" id="out">Sale price will appear here.</div>`
+};
+function openTool(id){content.innerHTML=templates[id];panel.classList.add('active');$('#tools').classList.add('hidden');panel.scrollIntoView({behavior:'smooth',block:'start'});}
+cards.forEach(c=>c.addEventListener('click',()=>openTool(c.dataset.tool)));
+$('#back').addEventListener('click',()=>{panel.classList.remove('active');$('#tools').classList.remove('hidden');$('#tools').scrollIntoView({behavior:'smooth'});});
+$('#search').addEventListener('input',e=>{let q=e.target.value.toLowerCase();cards.forEach(c=>c.classList.toggle('hidden',!c.innerText.toLowerCase().includes(q)));});
+const num=id=>Number(document.getElementById(id).value);
+const money=n=>'₹'+n.toLocaleString('en-IN',{maximumFractionDigits:2});
+window.calcAge=()=>{let d=new Date($('#dob').value),now=new Date();if(!$('#dob').value||d>now){$('#out').textContent='Please choose a valid date in the past.';return;}let y=now.getFullYear()-d.getFullYear(),m=now.getMonth()-d.getMonth(),day=now.getDate()-d.getDate();if(day<0){m--;day+=new Date(now.getFullYear(),now.getMonth(),0).getDate();}if(m<0){y--;m+=12;}$('#out').textContent=`Your age is ${y} years, ${m} months and ${day} days.`;};
+window.calcPercent=()=>{let p=num('p1'),v=num('p2');$('#out').textContent=`${p}% of ${v} = ${((p/100)*v).toLocaleString('en-IN',{maximumFractionDigits:4})}`;};
+window.calcGST=()=>{let a=num('amount'),r=num('rate')/100;if(a<0||!Number.isFinite(a))return $('#out').textContent='Enter a valid amount.';if($('#gstmode').value==='add'){let tax=a*r;$('#out').textContent=`Base amount: ${money(a)} · GST: ${money(tax)} · Total: ${money(a+tax)}`;}else{let base=a/(1+r);$('#out').textContent=`Amount before GST: ${money(base)} · GST included: ${money(a-base)} · Total: ${money(a)}`;}};
+window.calcEMI=()=>{let p=num('principal'),r=num('interest')/1200,n=num('years')*12;if(p<=0||n<=0||num('interest')<0)return $('#out').textContent='Enter valid loan details.';let emi=r===0?p/n:p*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1);$('#out').textContent=`Monthly EMI: ${money(emi)} · Total payment: ${money(emi*n)} · Total interest: ${money(emi*n-p)}`;};
+window.countWords=()=>{let t=$('#wordsText').value.trim(),w=t?t.split(/\s+/).length:0,c=$('#wordsText').value.length;$('#out').textContent=`Words: ${w} · Characters: ${c} · Reading time: ${w?Math.max(1,Math.ceil(w/200)):0} min`;};
+window.compressImage=()=>{let f=$('#imageFile').files[0];if(!f)return $('#out').textContent='Please select an image first.';let img=new Image(),url=URL.createObjectURL(f);img.onload=()=>{let canvas=document.createElement('canvas');canvas.width=img.width;canvas.height=img.height;canvas.getContext('2d').drawImage(img,0,0);canvas.toBlob(blob=>{if(!blob){$('#out').textContent='Could not compress this image.';URL.revokeObjectURL(url);return;}let a=document.createElement('a'),u=URL.createObjectURL(blob);a.href=u;a.download='compressed-image.jpg';a.textContent='Download compressed image';a.style.display='inline-block';a.style.color='#2448d8';$('#out').innerHTML=`Original: ${(f.size/1024).toFixed(1)} KB · Compressed: ${(blob.size/1024).toFixed(1)} KB · `;$('#out').append(a);URL.revokeObjectURL(url);},'image/jpeg',num('quality')/100);URL.revokeObjectURL(url);};img.onerror=()=>$('#out').textContent='Could not read this image.';img.src=url;};
+window.convertUnit=()=>{let factors={mm:.001,cm:.01,m:1,km:1000,in:.0254,ft:.3048};let v=num('unitval')*factors[$('#from').value]/factors[$('#to').value];$('#out').textContent=`${v.toLocaleString('en-IN',{maximumFractionDigits:6})} ${$('#to').value}`;};
+window.calcDiscount=()=>{let p=num('price'),d=num('discount');if(p<0||d<0||d>100)return $('#out').textContent='Enter a valid price and discount from 0 to 100.';$('#out').textContent=`You save ${money(p*d/100)} · Sale price: ${money(p*(1-d/100))}`;};
+</script>
+</body></html>
